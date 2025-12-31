@@ -61,6 +61,7 @@
     "zod": "^3.24.4"
   },
   "scripts": {
+    "expo": "node scripts/shim_expo.js",
     "start": "craco start",
     "build": "craco build",
     "test": "craco test"
